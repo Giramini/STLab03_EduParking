@@ -1,0 +1,56 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[31m [ 82%]
+[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[31mF[0m[32m.[0m[31m                                                          [100%][0m
+=================================== FAILURES ===================================
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = parked_hours(datetime.datetime(2026, 3, 1, 8, 0), datetime.datetime(2026, 3, 1, 9, 0))[0m
+[1m[31m     +    where datetime.datetime(2026, 3, 1, 9, 0) = after(60)[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_functions.py[0m:45: assert 2 == 1
+[1m[31mE   assert 3 == 2[0m
+[1m[31m     +  where 3 = parked_hours(datetime.datetime(2026, 3, 1, 8, 0), datetime.datetime(2026, 3, 1, 10, 0))[0m
+[1m[31m     +    where datetime.datetime(2026, 3, 1, 10, 0) = after(120)[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_functions.py[0m:45: assert 3 == 2
+[1m[31mE   AssertionError: assert True is False[0m
+[1m[31m     +  where True = can_enter('59A-12345')[0m
+[1m[31m     +    where can_enter = <parking_app.ParkingLot object at 0x7f501ee7ec00>.can_enter[0m
+[1m[31m     +      where <parking_app.ParkingLot object at 0x7f501ee7ec00> = <test_parking_lot.TestReq06CanEnter object at 0x7f501ef89a60>.lot[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:46: AssertionError: assert True is False
+[1m[31mE   Failed: DID NOT RAISE ValueError[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:61: Failed: DID NOT RAISE ValueError
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = <parking_app.ParkingLot object at 0x7f501ee50aa0>.occupied[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7f501ee50aa0> = <test_parking_lot.TestReq09AlreadyInside object at 0x7f501ef34da0>.lot[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:133: assert 2 == 1
+[1m[31mE   AssertionError: assert 30000 == 20000[0m
+[1m[31m     +  where 30000 = check_out('59A-12345', datetime.datetime(2026, 3, 1, 10, 0))[0m
+[1m[31m     +    where check_out = <parking_app.ParkingLot object at 0x7f501ee51a60>.check_out[0m
+[1m[31m     +      where <parking_app.ParkingLot object at 0x7f501ee51a60> = <test_parking_lot.TestReq10CheckOut object at 0x7f501ef7d940>.lot[0m
+[1m[31m     +    and   datetime.datetime(2026, 3, 1, 10, 0) = after(120)[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:163: AssertionError: assert 30000 == 20000
+[1m[31mE   assert 30000 == 80000[0m
+[1m[31m     +  where 30000 = <parking_app.ParkingLot object at 0x7f501ee52a80>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7f501ee52a80> = <test_parking_lot.TestReq12LostTicket object at 0x7f501ef88f80>.lot[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:202: assert 30000 == 80000
+[1m[31mE   assert 5000 == 55000[0m
+[1m[31m     +  where 5000 = <parking_app.ParkingLot object at 0x7f501ee535c0>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7f501ee535c0> = <test_parking_lot.TestReq12LostTicket object at 0x7f501ef7e360>.lot[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:213: assert 5000 == 55000
+[1m[31mE   assert 200000 == 250000[0m
+[1m[31m     +  where 200000 = <parking_app.ParkingLot object at 0x7f501ee52a50>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x7f501ee52a50> = <test_parking_lot.TestReq12LostTicket object at 0x7f501ef7dbb0>.lot[0m
+[1m[31m/home/claude/build/stlab03_work/test_parking_lot.py[0m:218: assert 200000 == 250000
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///home/claude/build/stlab03_work/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m test_parking_functions.py::[1mTestReq02ParkedHours::test_edge_minutes_around_full_hours[60-1][0m - assert 2 == 1
+[31mFAILED[0m test_parking_functions.py::[1mTestReq02ParkedHours::test_edge_minutes_around_full_hours[120-2][0m - assert 3 == 2
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnter::test_edge_debt_around_100000[100000-False][0m - AssertionError: assert True is False
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnter::test_edge_debt_at_limit_is_rejected_on_check_in[0m - Failed: DID NOT RAISE ValueError
+[31mFAILED[0m test_parking_lot.py::[1mTestReq09AlreadyInside::test_negative_same_plate_twice_keeps_occupied[0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq10CheckOut::test_edge_car_fee_around_base_package[120-20000][0m - AssertionError: assert 30000 == 20000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_revenue[0m - assert 30000 == 80000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_on_minimum_motorbike_fee[0m - assert 5000 == 55000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_surcharge_is_added_after_cap[0m - assert 200000 == 250000
+[31m[31m[1m9 failed[0m, [32m78 passed[0m[31m in 0.35s[0m[0m

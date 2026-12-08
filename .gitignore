@@ -1,0 +1,5 @@
+__pycache__/
+.coverage
+*.pyc
+.pytest_cache/
+weak_cov.json
